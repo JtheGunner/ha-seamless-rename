@@ -1,4 +1,6 @@
 {
   "name": "Seamless Rename",
-  "homeassistant": "2026.10.0"
+  "homeassistant": "2026.10.0",
+  "zip_release": true,
+  "filename": "seamless_rename.zip"
 }
