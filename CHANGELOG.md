@@ -4,6 +4,12 @@ All notable changes to this project are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Every release now carries a `seamless_rename.zip` asset, so HACS installs from the release and shows a download count.
+
 ## [0.1.0] - 2026-11-15
 
 First release.

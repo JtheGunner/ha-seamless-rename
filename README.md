@@ -51,7 +51,7 @@ It works with and without GitOps. Safety (backup, undo) never depends on git.
 
 ### HACS (custom repository)
 
-1. In HACS open **⋮ → Custom repositories**.
+1. In HACS (called **Marketplace** in newer versions) open **⋮ → Custom repositories**.
 2. Add `https://github.com/JtheGunner/ha-seamless-rename` with category **Integration**.
 3. Install **Seamless Rename** and restart Home Assistant.
 
